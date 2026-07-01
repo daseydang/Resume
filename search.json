@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Dasey Dang",
+    "section": "",
+    "text": "Dasey Dang\nMadison, WI | (405) 887-3011 | dddang2@wisc.edu | she/her/hers"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Dasey Dang",
+    "section": "Education",
+    "text": "Education\n\nUniversity of Wisconsin – Madison\nMadison, WI | Dec 2026\nMaster’s of Science in Psychology: Data Science and Human Behavior\n\n\nTrinity University\nSan Antonio, TX | May 2025\nBachelor’s of Science in Psychology, Ronald E. McNair Scholar"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Dasey Dang",
+    "section": "Experience",
+    "text": "Experience\n\nSubject Pool Coordinator\nTrinity University Psychology Department | San Antonio, TX | Aug 2023 - May 2025 - Coordinated participant scheduling across 10 concurrent studies, ensuring accuracy and timely communication - Acted as primary liaison between students and research faculty - Ensured IRB ethical compliance and audited confidential research records with a high level of data integrity\n\n\nStudent Assistant\nCenter of Science and Innovation – Business Operations Center | San Antonio, TX | Aug 2023 - May 2025 - Provided direct administrative support to faculty and senior staff, including correspondence management and document coordination - Streamlined communication flow between departments by organizing incoming/outgoing materials and prioritizing requests\n\n\nStudent Representative/Assistant\nTrinity University McNair Scholar Program | San Antonio, TX | Aug 2023 - May 2025 - Developed outreach and communication materials to support a first-generation graduate preparation program - Coordinated logistics across multiple McNair programs to increase student engagement and representation\n\n\nPrincipal Investigator – Undergraduate Researcher\nTrinity University Psychology Department | San Antonio, TX | Feb 2024 - May 2025 - Managed and analyzed research data using SPSS, Jamovi, and R across a 400+ hour independent project - Presented findings at SPSP Conference (Denver), translating technical results into accessible insights\n\n\nHead Youth Volunteer\nOklahoma Blood Institute | Oklahoma City, OK | Jun 2018 - May 2025 - Led and coordinated volunteer teams during high-volume blood drives, ensuring compliance with HIPAA protocols - Supported donor engagement and facilitated health record documentation during COVID-19 campaigns"
+  },
+  {
+    "objectID": "index.html#awards",
+    "href": "index.html#awards",
+    "title": "Dasey Dang",
+    "section": "Awards",
+    "text": "Awards\n\nZeta Chi – Educational Scholarship (Jan 2024)\nRonald E. McNair Scholar Program (Dec 2023)\nOK Governor’s Scholar Award (May 2021)"
+  },
+  {
+    "objectID": "index.html#leadership",
+    "href": "index.html#leadership",
+    "title": "Dasey Dang",
+    "section": "Leadership",
+    "text": "Leadership\n\nCommunications Chair, Greek Council\nPublic Relations Director, Zeta Chi Sorority\nOrientation Leader, Trinity University"
+  },
+  {
+    "objectID": "index.html#technical-administrative-skills",
+    "href": "index.html#technical-administrative-skills",
+    "title": "Dasey Dang",
+    "section": "Technical & Administrative Skills",
+    "text": "Technical & Administrative Skills\n\nData Analysis: R, Python, SPSS, Jamovi, REDCap\nAdministrative & Productivity Tools: Microsoft Office (Excel, Word, PowerPoint), Google Workspace, Canvas\nProgramming & Development: GitHub & VS Code Experience, HTML, Java, Scala\nOrganization & Workflow Tools: Notion (Campus Ambassador @ TU – implemented structured organizational systems for student use)"
+  }
+]
